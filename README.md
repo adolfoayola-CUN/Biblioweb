@@ -3,6 +3,7 @@
 # Biblioweb
 
 <img src="docs/logo biblioteca.png" alt="Logo Biblioweb" width="220" />
+<br/>
 **Creación de Sitio Web Full-Stack (Frontend + Backend) con Enfoque en Desarrollo en la Nube (Capa Gratuita) y Suite de Pruebas de Validación**
 
 *Asignatura: Ingeniería Web*
