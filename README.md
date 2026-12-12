@@ -1,23 +1,43 @@
+<div align="center">
+
 # Biblioweb
 
-[![Status](https://img.shields.io/badge/STATUS-EN%20DESARROLLO-65a30d?style=flat-square)]()
-[![License](https://img.shields.io/badge/LICENSE-NOT%20SPECIFIED-65a30d?style=flat-square)]()
+**Creación de Sitio Web Full-Stack (Frontend + Backend) con Enfoque en Desarrollo en la Nube (Capa Gratuita) y Suite de Pruebas de Validación**
 
-**Asignatura / Materia:** Ingeniería Web  
-Creación de Sitio Web Full-Stack (Frontend + Backend) con Enfoque en Desarrollo en la Nube (Capa Gratuita) y Suite de Pruebas de Validación
+*Asignatura / Materia: Ingeniería Web*
+
+<br/>
+
+![Frontend](https://img.shields.io/badge/frontend-React%20%2B%20Vite-4c1?style=flat-square)
+![Backend](https://img.shields.io/badge/backend-Express%20%2B%20pg-d946ef?style=flat-square)
+![Database](https://img.shields.io/badge/database-PostgreSQL-d946ef?style=flat-square)
+![Testing](https://img.shields.io/badge/qa-Jest%20%2B%20Postman-d946ef?style=flat-square)
+![Cloud](https://img.shields.io/badge/cloud-Neon%20%2B%20Render%20%2B%20Vercel-d946ef?style=flat-square)
+
+</div>
+
+---
+
+## Tecnologías
+
+- **Frontend:** React, Vite, Axios
+- **Backend:** Express, pg
+- **Base de Datos:** PostgreSQL
+- **Pruebas:** Postman, Jest
+- **Despliegue en la Nube (Capa Gratuita):** Neon, Render, Vercel
 
 ---
 
 ## Requisitos Funcionales
 
-- CRUD completo de libros funcional
-- CRUD completo de categorías funcional
-- Conexión PostgreSQL estable
-- API RESTful con rutas definidas
-- Frontend con 4 páginas (Home, Libros, Formulario de libro, detalles de libros)
-- Postman collection con todos los casos
-- Jest tests básicos implementados
-- Desplegado en Neon + Render + Vercel (pendiente de verificar)
+- [x] CRUD completo de libros funcional
+- [x] CRUD completo de categorías funcional
+- [x] Conexión PostgreSQL estable
+- [x] API RESTful con rutas definidas
+- [x] Frontend con 4 páginas (Home, Libros, Formulario de libro, detalles de libros)
+- [x] Postman collection con todos los casos
+- [x] Jest tests básicos implementados
+- [ ] Desplegado en Neon + Render + Vercel (pendiente de verificar)
 
 ---
 
