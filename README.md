@@ -30,13 +30,13 @@
 
 ## Requisitos Funcionales
 
-- [x] CRUD completo de libros funcional
-- [x] CRUD completo de categorías funcional
-- [x] Conexión PostgreSQL estable
-- [x] API RESTful con rutas definidas
-- [x] Frontend con 4 páginas (Home, Libros, Formulario de libro, detalles de libros)
-- [x] Postman collection con todos los casos
-- [x] Jest tests básicos implementados
+- [ ] CRUD completo de libros funcional
+- [ ] CRUD completo de categorías funcional
+- [ ] Conexión PostgreSQL estable
+- [ ] API RESTful con rutas definidas
+- [ ] Frontend con 4 páginas (Home, Libros, Formulario de libro, detalles de libros)
+- [ ] Postman collection con todos los casos
+- [ ] Jest tests básicos implementados
 - [ ] Desplegado en Neon + Render + Vercel (pendiente de verificar)
 
 ---
