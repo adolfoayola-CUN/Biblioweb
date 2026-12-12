@@ -4,7 +4,7 @@
 
 **Creación de Sitio Web Full-Stack (Frontend + Backend) con Enfoque en Desarrollo en la Nube (Capa Gratuita) y Suite de Pruebas de Validación**
 
-*Asignatura / Materia: Ingeniería Web*
+*Asignatura: Ingeniería Web*
 
 <br/>
 
