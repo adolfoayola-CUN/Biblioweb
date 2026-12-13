@@ -12,7 +12,7 @@
 
 ![Frontend](https://img.shields.io/badge/frontend-React%20%2B%20Vite-4c1?style=flat-square)
 ![Backend](https://img.shields.io/badge/backend-Express%20%2B%20pg-d946ef?style=flat-square)
-![Database](https://img.shields.io/badge/database-PostgreSQL-d946ef?style=flat-square)
+![Database](https://img.shields.io/badge/database-SQLite-d946ef?style=flat-square)
 ![Testing](https://img.shields.io/badge/qa-Jest%20%2B%20Postman-d946ef?style=flat-square)
 ![Cloud](https://img.shields.io/badge/cloud-Neon%20%2B%20Render%20%2B%20Vercel-d946ef?style=flat-square)
 
