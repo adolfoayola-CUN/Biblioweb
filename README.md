@@ -97,6 +97,7 @@ Biblioweb/
 │       └── biblioweb-collection.json
 │
 ├── docs/
+├── arquitectura/
 ├── .gitignore
 └── README.md
 ```
