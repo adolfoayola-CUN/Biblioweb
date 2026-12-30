@@ -9,3 +9,21 @@ flowchart TD
  F -->|HTTP JSON /api| B[Express / rutas / controladores]
  B -->|SQL parametrizado| D[(SQLite)]
 ```
+```mermaid
+erDiagram
+ CATEGORIES o|--o{ BOOKS : clasifica
+ CATEGORIES { 
+ int id PK
+ string name
+ string description
+ }
+ BOOKS {
+ int id PK
+ string title
+ string author
+ int year
+ string description
+ string pdf_url
+ int category_id FK
+ }
+```
