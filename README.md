@@ -77,7 +77,8 @@ Biblioweb/
 │   │   ├── services/
 │   │   │   └── api.js
 │   │   ├── App.jsx
-│   │   └── index.css
+│   │   └── index.css v1.1
+│   ├── index.html v1.1
 │   ├── package.json
 │   └── vite.config.js
 │
