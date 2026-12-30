@@ -27,3 +27,5 @@ erDiagram
  int category_id FK
  }
 ```
+
+SQLite integrado en Node evita dependencias nativas adicionales; React conserva las vistas originales; Bootstrap local evita depender de CDN. Express conserva el framework requerido. Una categoría con libros no puede eliminarse. Los libros pueden no tener categoría.
