@@ -34,7 +34,7 @@ SQLite integrado en Node evita dependencias nativas adicionales; React conserva 
 
 | Rol | Archivos |
 |---|---|
-| Ayela Torres - Frontend | frontend/ |
+| Ayela Torres - Frontend | frontend/src,pages,services, |
 | Damian Ojeda- Backend | backend/app.js, server.js, routes/, controllers/ |
 | Adolfo Ayola - Arquitectura y nube | backend/config/, docs/arquitectura.md/ |
 | Angela Acosta - QA | backend/tests/, qa/, docs/qa.md |
