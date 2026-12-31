@@ -1,1 +1,7 @@
-
+CREATE TABLE IF NOT EXISTS categories (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, description TEXT
+);
+CREATE TABLE IF NOT EXISTS books (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT NOT NULL, author TEXT NOT NULL,
+ year INTEGER, description TEXT, pdf_url TEXT, category_id INTEGER REFERENCES categories(id)
+);
